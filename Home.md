@@ -14,7 +14,7 @@ URL: http://geo.fsv.cvut.cz/osgeorel/qgis-plugins.xml
 ```
 ![Detaily repozitáře](https://github.com/ctu-osgeorel/qgis-plugins-repository/blob/master/images/qgis-osgeorel-ctu-details.png)
 
-Neboť se jedná většinou jedná o experimentální moduly, které vznikly jako výstup bakalářškých a diplomových prací, tak povolte i tyto moduly.
+Neboť se většinou jedná o _experimentální_ zásuvné moduly, které vznikly jako výstup bakalářškých a diplomových prací, tak povolte i tyto moduly.
 
 ![Experimentální moduly](https://github.com/ctu-osgeorel/qgis-plugins-repository/blob/master/images/qgis-osgeorel-ctu-exp.png)
 
