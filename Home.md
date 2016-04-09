@@ -2,7 +2,7 @@ Tato stránka popisuje, jak do open source nástroje [QGIS](http://qgis.org) doi
 
 ## Návod
 
-Otevřete dialog pro správu zásuvných modulu v menu `Zásuvné moduly | Instalovat a spravovat zásuvné moduly`. Poté v záložce `Nastavení` přidejte nový repozitář.
+Otevřte dialog pro správu zásuvných modulu v menu `Zásuvné moduly | Instalovat a spravovat zásuvné moduly`. Poté v záložce `Nastavení` přidejte nový repozitář.
 
 ![Přidat nový repozitář](https://github.com/ctu-osgeorel/qgis-plugins-repository/blob/master/images/qgis-osgeorel-ctu-add.png)
 
