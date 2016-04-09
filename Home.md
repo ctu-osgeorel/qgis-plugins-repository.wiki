@@ -8,5 +8,7 @@ Otevřete dialog pro správu zásuvných modulu v menu `Zásuvné moduly | Insta
 
 V dialogu repozitáře nastavte:
 
+```
 Název: OSGeoREL CVUT
 URL: http://geo.fsv.cvut.cz/osgeorel/qgis-plugins.xml
+```
