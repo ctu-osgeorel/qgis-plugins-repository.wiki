@@ -18,6 +18,6 @@ Neboť se většinou jedná o _experimentální_ zásuvné moduly, které vznikl
 
 ![Experimentální moduly](https://github.com/ctu-osgeorel/qgis-plugins-repository/blob/master/images/qgis-osgeorel-ctu-exp.png)
 
-Poté se by měly zásuvné moduly z repozitáře OSGeoREL ČVUT v Praze objevit a připraveny k nainstalování. 
+Poté se by měly zásuvné moduly z repozitáře OSGeoREL ČVUT v Praze objevit a být připraveny k nainstalování. 
 
 ![Příklad zásuvného modulu](https://github.com/ctu-osgeorel/qgis-plugins-repository/blob/master/images/qgis-osgeorel-ctu-example.png)
